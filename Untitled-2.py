@@ -19,3 +19,9 @@ from sklearn.metrics import (
     roc_auc_score, confusion_matrix, roc_curve, precision_recall_curve,
     average_precision_score,
 )
+
+SEED = 42
+DATA_PATH = Path("D:\\VScode\\online_shoppers_intention.csv")
+FIG_DIR = Path("figures")
+RES_DIR = Path("results")
+MULTI_CAT = ["Month", "OperatingSystems", "Browser", "Region", "TrafficType"]
