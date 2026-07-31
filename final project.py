@@ -25,3 +25,20 @@ DATA_PATH = Path("D:\\VScode\\online_shoppers_intention.csv")
 FIG_DIR = Path("figures")
 RES_DIR = Path("results")
 MULTI_CAT = ["Month", "OperatingSystems", "Browser", "Region", "TrafficType"]
+
+sns.set_theme(style="white")
+plt.rcParams.update({
+    "font.family": "serif",
+    "font.serif": ["Times New Roman", "DejaVu Serif", "serif"],
+    "axes.grid": False,
+    "axes.spines.top": False,
+    "axes.spines.right": False,
+    "axes.edgecolor": "#333333",
+    "axes.linewidth": 0.9,
+    "axes.titlesize": 12,
+    "axes.titleweight": "bold",
+    "figure.dpi": 120,
+    "savefig.dpi": 300,
+    "savefig.bbox": "tight",
+    "axes.unicode_minus": False,
+})
