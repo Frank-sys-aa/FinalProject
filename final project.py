@@ -42,3 +42,7 @@ plt.rcParams.update({
     "savefig.bbox": "tight",
     "axes.unicode_minus": False,
 })
+
+def set_seed(seed: int = SEED) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
